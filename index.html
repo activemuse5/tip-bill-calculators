@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Tip &amp; Bill Calculators — Free Tip Calculator, Split the Bill &amp; How Much to Tip</title>
+    <meta name="description" content="Free tip calculator, split the bill calculator and how-much-to-tip guide. Work out tips, totals and per-person shares — no sign-up, runs in your browser." />
+    <link rel="canonical" href="https://activemuse5.github.io/tip-bill-calculators/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tip &amp; Bill Calculators — Free Tip Calculator, Split the Bill &amp; How Much to Tip" />
+    <meta property="og:description" content="Free tip calculator, split the bill calculator and how-much-to-tip guide. Work out tips, totals and per-person shares — no sign-up, runs in your browser." />
+    <meta property="og:url" content="https://activemuse5.github.io/tip-bill-calculators/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Tip &amp; Bill Calculators — Free Tip Calculator, Split the Bill &amp; How Much to Tip" />
+    <meta name="twitter:description" content="Free tip calculator, split the bill calculator and how-much-to-tip guide. Work out tips, totals and per-person shares — no sign-up, runs in your browser." />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Tip & Bill Calculators",
+      "url": "https://activemuse5.github.io/tip-bill-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free tip calculator, split the bill calculator and how-much-to-tip guide. Work out tips, totals and per-person shares — no sign-up, runs in your browser."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the tip calculated before or after tax?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Before tax. The standard US convention is to tip a percentage of the pre-tax bill — the price of the food or service before sales tax is added. On a $48 meal with 8% tax, a 20% tip is $9.60 on the pre-tax price, not $10.37 on the $51.84 taxed total. This site's calculators always tip on the pre-tax amount, and the discount, tax and tip tool shows each line separately so you can see it." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I tip at a restaurant?",
+          "acceptedAnswer": { "@type": "Answer", "text": "15% to 20% of the pre-tax bill is the standard US range: 15% for adequate service, 20% for good service, and more for exceptional service. The exact amount is your call — these are common conventions, not rules — and you can change the percentages in the \"How much should I tip?\" calculator above." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I tip a delivery driver?",
+          "acceptedAnswer": { "@type": "Answer", "text": "15% to 20% of the pre-tax order total is the usual range, with a minimum of around $3 to $5 on small orders so the tip is worth the trip. Bad weather, a long distance or a heavy order are common reasons to tip towards the top of the range." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I split a bill between people?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add the tip to the total first, then divide by the number of people — or split the bill first and tip each share; the maths gives the same answer either way. On a $96 bill with a 20% tip, the total is $115.20, so four people pay $28.80 each. If one person ordered far more than the rest, split by what each person ordered instead of equally — see the guide above." }
+        },
+        {
+          "@type": "Question",
+          "name": "What percentage did I tip?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Divide the tip you paid by the pre-tax bill and multiply by 100. A $16 tip on an $80 bill is 16 ÷ 80 × 100 = 20%. The reverse tip calculator above does this for you and tells you whether the result is below, at or above the usual 15–20% standard." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to tip for takeout?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No — tipping for takeout is optional. There is no service at the table, so there is no expected percentage. Many people leave nothing, or a small amount such as 10% or a couple of dollars, especially for a large or complicated order. The choice is yours." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the tipped minimum wage?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Under federal US law, an employer must pay a tipped worker at least $2.13 per hour in cash wages, and the worker's cash wages plus tips must reach at least $7.25 per hour — if they don't, the employer must make up the difference. Many states require a higher cash wage, so check your own state's rate. The tipped worker calculator above illustrates the federal rule only; it is not legal advice." }
+        }
+      ]
+    }
+    </script>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --faint: #57657a;
+        --line: #e2e8f0;
+        --accent: #d97706;
+        --accent-dark: #b45309;
+        --tint: #fffbeb;
+        --tint-line: #fde68a;
+        --warn-bg: #fffbeb;
+        --warn-line: #fde68a;
+        --warn-ink: #92400e;
+        --radius: 14px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      a { color: var(--accent-dark); }
+      :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+      /* ---------- sticky nav ---------- */
+      .topnav {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(255,255,255,.96);
+        border-bottom: 1px solid var(--line);
+      }
+      .topnav-inner {
+        max-width: 920px; margin: 0 auto; padding: 8px 16px;
+        display: flex; flex-wrap: wrap; gap: 2px 4px; align-items: center;
+      }
+      .topnav a {
+        color: var(--ink); text-decoration: none; font-weight: 600; font-size: .92rem;
+        padding: 8px 10px; border-radius: 8px; min-height: 2.25rem; display: inline-flex; align-items: center;
+      }
+      .topnav a:hover { background: var(--tint); color: var(--accent-dark); }
+
+      .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px 48px; }
+
+      /* ---------- intro ---------- */
+      .intro { padding: 34px 0 6px; }
+      .intro h1 { font-size: clamp(1.7rem, 4.5vw, 2.3rem); line-height: 1.15; margin: 0 0 10px; letter-spacing: -.01em; }
+      .intro p { color: var(--muted); max-width: 62ch; margin: 0 0 14px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chips a {
+        background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+        padding: 7px 14px; font-size: .9rem; font-weight: 600; text-decoration: none; color: var(--ink);
+        min-height: 2.25rem; display: inline-flex; align-items: center;
+      }
+      .chips a:hover { border-color: var(--accent); color: var(--accent-dark); }
+
+      /* ---------- tool cards ---------- */
+      .tool {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px; margin-top: 22px; scroll-margin-top: 76px;
+      }
+      .tool-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 4px; }
+      .tool-icon {
+        flex: 0 0 auto; width: 42px; height: 42px; border-radius: 10px;
+        background: var(--tint); color: var(--accent-dark);
+        display: flex; align-items: center; justify-content: center;
+      }
+      .tool-icon svg { width: 24px; height: 24px; }
+      .tool h2 { font-size: 1.3rem; margin: 2px 0 2px; line-height: 1.25; }
+      .tool .sub { color: var(--muted); margin: 0; font-size: .95rem; }
+
+      .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 12px; }
+      .field label { display: block; font-size: .85rem; font-weight: 600; color: var(--muted); margin-bottom: 5px; }
+      .field input, .field select, .field textarea {
+        width: 100%; font: inherit; color: var(--ink);
+        border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; background: #fff;
+      }
+      .field input:disabled { background: var(--bg); color: var(--faint); }
+      .field .hint { font-size: .8rem; color: var(--faint); margin-top: 4px; }
+      .field.wide { grid-column: 1 / -1; }
+      input[type="range"] { width: 100%; accent-color: var(--accent); padding: 0; }
+      .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+      .preset {
+        border: 1px solid var(--tint-line); background: #fff; color: var(--accent-dark);
+        border-radius: 999px; font: inherit; font-size: .9rem; font-weight: 700;
+        cursor: pointer; padding: 5px 14px; min-height: 2rem;
+      }
+      .preset:hover { border-color: var(--accent); }
+      .preset[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+      .result {
+        background: var(--tint); border: 1px solid var(--tint-line); border-radius: 12px;
+        padding: 16px 18px; margin-top: 18px;
+      }
+      .result .big { font-size: clamp(2rem, 6vw, 2.7rem); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; color: var(--accent-dark); }
+      .result .big-label { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-dark); margin-bottom: 2px; }
+      .result .big-sub { font-size: 1.15rem; font-weight: 700; color: var(--accent-dark); margin-top: 2px; }
+      .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 14px; }
+      .stat { background: rgba(255,255,255,.75); border: 1px solid var(--tint-line); border-radius: 10px; padding: 10px 12px; }
+      .stat .v { font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
+      .stat .k { font-size: .82rem; color: var(--muted); font-weight: 600; }
+      .formula { font-size: .88rem; color: var(--muted); margin: 14px 0 0; }
+      .formula strong { color: var(--ink); }
+      .notice {
+        margin: 12px 0 0; font-size: .85rem; color: var(--muted);
+        border-top: 1px dashed var(--line); padding-top: 10px;
+      }
+      .msg {
+        display: none; margin-top: 12px; background: var(--tint); border: 1px solid var(--tint-line);
+        color: var(--ink); border-radius: 10px; padding: 10px 12px; font-size: .95rem;
+      }
+      .msg.show { display: block; }
+      .msg strong { color: var(--accent-dark); }
+
+      /* ---------- guides / faq / trust ---------- */
+      .section { margin-top: 40px; scroll-margin-top: 76px; }
+      .section > h2 { font-size: 1.55rem; margin: 0 0 6px; letter-spacing: -.01em; }
+      .section > .lede { color: var(--muted); margin: 0 0 16px; max-width: 64ch; }
+      .guide {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px; margin-top: 16px;
+      }
+      .guide h3 { margin: 0 0 8px; font-size: 1.18rem; line-height: 1.3; }
+      .guide p { color: #334155; margin: 0 0 10px; }
+      .guide p:last-child { margin-bottom: 0; }
+      .worked {
+        background: var(--tint); border: 1px solid var(--tint-line); border-radius: 10px;
+        padding: 12px 14px; margin: 12px 0; font-size: .95rem;
+      }
+      .worked strong { color: var(--accent-dark); }
+
+      details.faq {
+        background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-top: 10px;
+      }
+      details.faq summary { cursor: pointer; font-weight: 700; padding: 14px 16px; list-style: none; }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary::after { content: "+"; float: right; color: var(--accent-dark); font-weight: 800; }
+      details.faq[open ] summary::after { content: "–"; }
+      details.faq .a { padding: 0 16px 16px; color: #334155; }
+      details.faq .a p { margin: 0; }
+
+      .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+      .trust {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+        scroll-margin-top: 76px;
+      }
+      .trust h3 { margin: 0 0 8px; font-size: 1.05rem; }
+      .trust p { margin: 0 0 10px; color: #334155; font-size: .95rem; }
+      .trust p:last-child { margin-bottom: 0; }
+
+      footer {
+        margin-top: 44px; border-top: 1px solid var(--line); padding-top: 18px;
+        color: var(--faint); font-size: .88rem; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between;
+      }
+      @media (max-width: 520px) {
+        .tool { padding: 18px 16px; }
+        .guide { padding: 18px 16px; }
+        .fields { grid-template-columns: 1fr 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="topnav" aria-label="Calculators">
+      <div class="topnav-inner">
+        <a href="#tipcalc">Tip Calculator</a>
+        <a href="#splitbill">Split the Bill</a>
+        <a href="#howmuch">How Much to Tip</a>
+        <a href="#reversetip">Reverse Tip</a>
+        <a href="#discounttax">Discount, Tax &amp; Tip</a>
+        <a href="#tippedworker">Tipped Worker Pay</a>
+        <a href="#guides">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+
+    <div class="wrap">
+      <header class="intro">
+        <h1>Free tip &amp; bill calculators</h1>
+        <p>Six free calculators that run entirely in your browser — no sign-up, nothing uploaded. Use the tip calculator to work out a tip on a $100 bill or any other amount, the split the bill calculator to divide a meal fairly, the how much to tip calculator for the usual range for each service, the reverse tip calculator to check what percentage you actually tipped, a discount, tax and tip total, and a tipped worker pay calculator. Tips are always calculated on the pre-tax bill, and every formula is shown under its result so you can check the maths yourself.</p>
+        <div class="chips">
+          <a href="#tipcalc">Tip calculator</a>
+          <a href="#splitbill">Split the bill</a>
+          <a href="#howmuch">How much to tip</a>
+          <a href="#reversetip">Reverse tip</a>
+          <a href="#discounttax">Discount, tax &amp; tip</a>
+          <a href="#tippedworker">Tipped worker pay</a>
+        </div>
+      </header>
+
+      <main>
+        <!-- ============ 1. Tip Calculator ============ -->
+        <article class="tool" id="tipcalc">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <h2>Tip Calculator</h2>
+              <p class="sub">How much is a 20% tip on $100? Enter the bill, pick a percentage, and split it between everyone at the table.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="tip-bill">Bill amount ($) — pre-tax</label>
+              <input id="tip-bill" type="number" inputmode="decimal" min="0" step="0.01" value="100" />
+            </div>
+            <div class="field">
+              <label for="tip-pct-num">Tip percentage (%)</label>
+              <input id="tip-pct-num" type="number" inputmode="decimal" min="0" max="100" step="1" value="20" />
+            </div>
+            <div class="field">
+              <label for="tip-people">Number of people</label>
+              <input id="tip-people" type="number" inputmode="numeric" min="1" step="1" value="4" />
+            </div>
+            <div class="field wide">
+              <label for="tip-pct">Tip percentage slider</label>
+              <input id="tip-pct" type="range" min="0" max="100" step="1" value="20" />
+            </div>
+          </div>
+          <div class="presets" role="group" aria-label="Common tip percentages">
+            <button type="button" class="preset" data-pct="10">10%</button>
+            <button type="button" class="preset" data-pct="15">15%</button>
+            <button type="button" class="preset" data-pct="18">18%</button>
+            <button type="button" class="preset" data-pct="20" aria-pressed="true">20%</button>
+            <button type="button" class="preset" data-pct="25">25%</button>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">Tip amount</div>
+            <div class="big" id="tip-amt">$20.00</div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="tip-total">$120.00</div><div class="k">Total with tip</div></div>
+              <div class="stat"><div class="v" id="tip-per">$5.00</div><div class="k">Tip per person</div></div>
+              <div class="stat"><div class="v" id="tip-total-per">$30.00</div><div class="k">Total per person</div></div>
+            </div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> tip = bill × tip%; total = bill + tip; tip per person = tip ÷ people; total per person = total ÷ people. <strong>Sources:</strong> calculator.net tip calculator ("a tip of 15% of the before tax meal price is typically expected"); Consumer Reports tipping guide ("Leave 15 to 20 percent of the pretax total of your bill").</p>
+          <p class="notice">Tips are calculated on the pre-tax bill — the price before sales tax is added. Change the percentage freely: 15–20% is the usual US range for table service, but the right amount is your call.</p>
+        </article>
+
+        <!-- ============ 2. Split the Bill ============ -->
+        <article class="tool" id="splitbill">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.5 7.5l7 9M15.5 7.5l-7 9"/></svg>
+            </div>
+            <div>
+              <h2>Split the Bill Calculator</h2>
+              <p class="sub">Divide a restaurant bill — tip included — equally between everyone. Enter the total, the number of people and the tip percentage.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="split-total">Total bill ($) — pre-tax</label>
+              <input id="split-total" type="number" inputmode="decimal" min="0" step="0.01" value="120" />
+            </div>
+            <div class="field">
+              <label for="split-people">Number of people</label>
+              <input id="split-people" type="number" inputmode="numeric" min="1" step="1" value="4" />
+            </div>
+            <div class="field">
+              <label for="split-tip">Tip percentage (%)</label>
+              <input id="split-tip" type="number" inputmode="decimal" min="0" max="100" step="1" value="20" />
+            </div>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">Each person pays</div>
+            <div class="big" id="split-each">$36.00</div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="split-tip-amt">$24.00</div><div class="k">Tip amount</div></div>
+              <div class="stat"><div class="v" id="split-grand">$144.00</div><div class="k">Grand total with tip</div></div>
+            </div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> tip = total × tip%; grand total = total + tip; each person pays = grand total ÷ people. <strong>Sources:</strong> calculator.net shared bill tip calculator (price + tip % + number of people → tip and total per person); Consumer Reports tipping guide (multiply the pre-tax total by the percentage).</p>
+          <p class="notice">An equal split assumes everyone ordered roughly the same. If one person ordered far more, split by what each person ordered instead — see the guide below.</p>
+        </article>
+
+        <!-- ============ 3. How Much Should I Tip? ============ -->
+        <article class="tool" id="howmuch">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.7c0 1.6-2.4 2-2.4 3.3M12 17h.01"/></svg>
+            </div>
+            <div>
+              <h2>How Much Should I Tip?</h2>
+              <p class="sub">Pick the service and the bill — the calculator shows the usual tip range. Ranges are common US conventions, not rules, and you can edit them.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="tip3-service">Service</label>
+              <select id="tip3-service">
+                <option value="restaurant" selected>Restaurant</option>
+                <option value="delivery">Food delivery</option>
+                <option value="rideshare">Rideshare / taxi</option>
+                <option value="hair">Hairstylist / barber</option>
+                <option value="nails">Nail salon</option>
+                <option value="bartender">Bartender</option>
+                <option value="housekeeping">Hotel housekeeping</option>
+                <option value="movers">Movers</option>
+                <option value="valet">Valet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tip3-bill">Bill amount ($) — pre-tax</label>
+              <input id="tip3-bill" type="number" inputmode="decimal" min="0" step="0.01" value="75" />
+            </div>
+            <div class="field">
+              <label for="tip3-lo" id="tip3-lo-label">Low end (%)</label>
+              <input id="tip3-lo" type="number" inputmode="decimal" min="0" step="0.5" value="15" />
+            </div>
+            <div class="field">
+              <label for="tip3-hi" id="tip3-hi-label">High end (%)</label>
+              <input id="tip3-hi" type="number" inputmode="decimal" min="0" step="0.5" value="20" />
+            </div>
+            <div class="field" id="tip3-hk-nights-field" style="display:none">
+              <label for="tip3-nights">Nights</label>
+              <input id="tip3-nights" type="number" inputmode="numeric" min="1" step="1" value="1" />
+            </div>
+            <div class="field" id="tip3-hk-guests-field" style="display:none">
+              <label for="tip3-guests">Guests (people)</label>
+              <input id="tip3-guests" type="number" inputmode="numeric" min="1" step="1" value="1" />
+            </div>
+            <div class="field" id="tip3-mv-workers-field" style="display:none">
+              <label for="tip3-workers">Movers (workers)</label>
+              <input id="tip3-workers" type="number" inputmode="numeric" min="1" step="1" value="2" />
+            </div>
+            <div class="field" id="tip3-mv-days-field" style="display:none">
+              <label for="tip3-days">Days</label>
+              <input id="tip3-days" type="number" inputmode="numeric" min="1" step="1" value="1" />
+            </div>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">Suggested tip</div>
+            <div class="big" id="tip3-tip">$11.25 – $15.00</div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="tip3-total">$86.25 – $90.00</div><div class="k">Total with tip</div></div>
+              <div class="stat"><div class="v" id="tip3-range">15% – 20%</div><div class="k">Tip range used</div></div>
+            </div>
+            <div class="msg show" id="tip3-note">15–20% of the pre-tax bill is the standard US range for table service.</div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> for percentage services, tip = bill × low% to bill × high%; for flat-amount services, tip = flat amount × nights × guests (housekeeping), × workers × days (movers), or the flat amount itself (valet). <strong>Sources:</strong> calculator.net tip calculator typical US tip table (restaurants/bartenders 15–20%, food delivery 15–20%, hairstylists/barber/nail 10–20%, taxi/limo 15–20%); Capital One tipping guide ("Standard tips often range from 15% to 20% for many services"; valet $3–$5); Ally tipping guide (movers $20–$50 per worker).</p>
+          <p class="notice">These are common US conventions — customs vary by country, and in parts of East Asia tipping can even be seen as insulting. The low and high ends are editable: change them to match your own habit or local custom.</p>
+        </article>
+
+        <!-- ============ 4. Reverse Tip Calculator ============ -->
+        <article class="tool" id="reversetip">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            </div>
+            <div>
+              <h2>Reverse Tip Calculator</h2>
+              <p class="sub">What percentage did I tip? Enter the bill and what you actually paid — as the tip itself, or as the total — and see the percentage with a verdict.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="rev-bill">Bill amount ($) — pre-tax</label>
+              <input id="rev-bill" type="number" inputmode="decimal" min="0" step="0.01" value="80" />
+            </div>
+            <div class="field">
+              <label for="rev-mode">I know…</label>
+              <select id="rev-mode">
+                <option value="tip" selected>The tip I paid</option>
+                <option value="total">The total I paid</option>
+              </select>
+            </div>
+            <div class="field" id="rev-tip-field">
+              <label for="rev-tip">Tip paid ($)</label>
+              <input id="rev-tip" type="number" inputmode="decimal" min="0" step="0.01" value="16" />
+            </div>
+            <div class="field" id="rev-total-field" style="display:none">
+              <label for="rev-total">Total paid ($)</label>
+              <input id="rev-total" type="number" inputmode="decimal" min="0" step="0.01" value="96" />
+            </div>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">You tipped</div>
+            <div class="big" id="rev-pct">20.00%</div>
+            <div class="msg show" id="rev-verdict"><strong>That's a 20% tip — standard.</strong> The usual US range for table service is 15–20% of the pre-tax bill.</div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="rev-tip-amt">$16.00</div><div class="k">Tip paid</div></div>
+              <div class="stat"><div class="v" id="rev-total-amt">$96.00</div><div class="k">Total paid</div></div>
+            </div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> tip% = (tip paid ÷ bill) × 100; if you enter the total instead, tip paid = total paid − bill. <strong>Sources:</strong> calculator.net tip calculator definition (tip = bill × percentage, inverted); Consumer Reports tipping guide (multiply the pre-tax total by 0.15 or 0.2).</p>
+          <p class="notice">The verdict compares your tip with the usual 15–20% US standard for table service. Below 10% is below standard, 15–20% is standard, and above 25% is very generous — but the right amount is always your call.</p>
+        </article>
+
+        <!-- ============ 5. Discount, Tax & Tip Total ============ -->
+        <article class="tool" id="discounttax">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 11 3.8A2 2 0 0 0 9.6 3.2H4a1 1 0 0 0-1 1v5.6c0 .5.2 1 .6 1.4l9.6 9.6a2 2 0 0 0 2.8 0l4.6-4.6a2 2 0 0 0 0-2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+            </div>
+            <div>
+              <h2>Discount, Tax &amp; Tip Total Calculator</h2>
+              <p class="sub">A coupon, sales tax and a tip all at once. The tip is calculated on the discounted pre-tax subtotal — the price you actually paid for the food or service.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="dtt-bill">Bill amount ($)</label>
+              <input id="dtt-bill" type="number" inputmode="decimal" min="0" step="0.01" value="100" />
+            </div>
+            <div class="field">
+              <label for="dtt-disc">Discount (%)</label>
+              <input id="dtt-disc" type="number" inputmode="decimal" min="0" max="100" step="1" value="10" />
+            </div>
+            <div class="field">
+              <label for="dtt-tax">Sales tax (%)</label>
+              <input id="dtt-tax" type="number" inputmode="decimal" min="0" step="0.1" value="8" />
+            </div>
+            <div class="field">
+              <label for="dtt-tip">Tip (%)</label>
+              <input id="dtt-tip" type="number" inputmode="decimal" min="0" max="100" step="1" value="20" />
+            </div>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">Total to pay</div>
+            <div class="big" id="dtt-total">$115.20</div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="dtt-disc-amt">$90.00</div><div class="k">Discounted subtotal</div></div>
+              <div class="stat"><div class="v" id="dtt-tax-amt">$7.20</div><div class="k">Sales tax</div></div>
+              <div class="stat"><div class="v" id="dtt-tip-amt">$18.00</div><div class="k">Tip</div></div>
+            </div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> discounted subtotal = bill × (1 − discount%); tax = discounted subtotal × tax%; tip = discounted subtotal × tip%; total = discounted subtotal + tax + tip. <strong>Sources:</strong> calculator.net tip calculator (tip is a percentage "of the before tax meal price"); Ally tipping guide ("Restaurant tips are calculated on the pre-tax bill — not the total"); Marcus tipping guide ("the tip is a percentage of the pre-tax total").</p>
+          <p class="notice">The tip is always taken on the discounted pre-tax subtotal, because that is the price you actually paid for the food or service — the tax goes to the government, not to the server. If a restaurant ever suggests tipping on the taxed total, this tool shows you the difference.</p>
+        </article>
+
+        <!-- ============ 6. Tipped Worker Pay Calculator ============ -->
+        <article class="tool" id="tippedworker">
+          <div class="tool-head">
+            <div class="tool-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg>
+            </div>
+            <div>
+              <h2>Tipped Worker Pay Calculator</h2>
+              <p class="sub">Are your cash wages plus tips reaching the federal minimum? Uses the federal figures — $2.13 cash wage and a $7.25 floor — and checks whether a top-up is owed.</p>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="tw-wage">Hourly cash wage ($)</label>
+              <input id="tw-wage" type="number" inputmode="decimal" min="0" step="0.01" value="2.13" />
+              <div class="hint">Federal minimum is $2.13 — enter your state's rate if it is higher.</div>
+            </div>
+            <div class="field">
+              <label for="tw-hours">Hours worked this week</label>
+              <input id="tw-hours" type="number" inputmode="decimal" min="0" step="0.5" value="40" />
+            </div>
+            <div class="field">
+              <label for="tw-tips">Tips earned this week ($)</label>
+              <input id="tw-tips" type="number" inputmode="decimal" min="0" step="0.01" value="320" />
+            </div>
+          </div>
+
+          <div class="result" aria-live="polite">
+            <div class="big-label">Total weekly pay</div>
+            <div class="big" id="tw-total">$405.20</div>
+            <div class="msg show" id="tw-verdict"><strong>Above the federal floor by $115.20 — no top-up needed.</strong></div>
+            <div class="stats">
+              <div class="stat"><div class="v" id="tw-cash">$85.20</div><div class="k">Cash wages</div></div>
+              <div class="stat"><div class="v" id="tw-eff">$10.13 / hr</div><div class="k">Effective hourly rate</div></div>
+              <div class="stat"><div class="v" id="tw-floor">$290.00</div><div class="k">Federal floor ($7.25 × hours)</div></div>
+            </div>
+          </div>
+
+          <p class="formula"><strong>Formula:</strong> cash wages = hourly cash wage × hours; total pay = cash wages + tips; effective hourly rate = total pay ÷ hours; federal floor = $7.25 × hours. If total pay is below the floor, the employer must make up the difference. <strong>Sources:</strong> US Department of Labor, Fact Sheet #15 — Tipped Employees Under the FLSA ("An employer must pay a tipped worker at least $2.13 per hour… the federal minimum wage, which is currently $7.25 per hour… If an employee's tips combined with the employer's direct (or cash) wages do not equal the minimum hourly wage… the employer must make up the difference"); US Department of Labor tipped minimum wage table ("Many states, however, require higher direct wage amounts").</p>
+          <p class="notice"><strong>Illustration only — not legal advice.</strong> These are the federal figures. Many states require a higher cash wage, and some states do not allow a tip credit at all. Enter your own state's cash wage above, and check your state labour department or a lawyer for anything that affects your pay.</p>
+        </article>
+
+        <!-- ============ Guides ============ -->
+        <section class="section" id="guides">
+          <h2>Guides</h2>
+          <p class="lede">Short, practical explainers with the maths worked through in full, using the same formulas as the calculators above.</p>
+
+          <article class="guide">
+            <h3>How to calculate a tip in your head — the move-the-decimal method</h3>
+            <p>You do not need a calculator to work out a tip. The trick is to start with 10%: move the decimal point one place to the left. From there, every other common percentage is one easy step away. To get 20%, double the 10% figure. To get 15%, take 10% and add half of it again. To get 18%, take 20% and subtract a tenth of it — or just take 10% plus 5% plus 3%, which is rarely worth the bother when 20% is sitting right there.</p>
+            <div class="worked"><strong>Worked example.</strong> A $64 bill. 10% is $6.40 (move the decimal). 20% is double that: <strong>$12.80</strong>. 15% is $6.40 plus half of $6.40 ($3.20): <strong>$9.60</strong>. If you want to round, $13 on a $64 bill is just over 20% — nobody will mind.</div>
+            <p>Two habits make the method reliable. First, always work from the pre-tax total — the subtotal on the receipt before sales tax. Tipping on the taxed total quietly adds a tip on the tax, which is money that goes to the government, not to the server. Second, round in the server's favour when the number is awkward: a tip of $9.60 is exact, but rounding it to $10 costs you forty cents and removes all the mental effort from the next bill. The point of the method is not precision to the cent — it is a good tip, worked out in five seconds, before the card machine arrives.</p>
+          </article>
+
+          <article class="guide">
+            <h3>How much should you tip? The 15–20% standard explained</h3>
+            <p>In the United States, 15% to 20% of the pre-tax bill is the standard range for table service: 15% for adequate service, 20% for good service, and more for exceptional service. The range exists because tipping is a judgement, not a price — the percentage is a way of saying how the service felt, and the bill is a way of scaling that judgement to the size of the meal. A 20% tip on a $48 lunch and a 20% tip on a $240 dinner are the same judgement at different scales.</p>
+            <div class="worked"><strong>Worked example.</strong> A $48 meal with 8% sales tax. The taxed total is $48 × 1.08 = $51.84. A 20% tip on the pre-tax bill is $48 × 0.20 = <strong>$9.60</strong>. The same 20% on the taxed total would be $51.84 × 0.20 = $10.37 — about $0.77 more, a tip on the tax itself. That is why every calculator on this page tips on the pre-tax amount.</div>
+            <p>When should you move outside the range? Tip above 20% for genuinely outstanding service, for a very large party that kept the server running, or when the bill is small — a 20% tip on a $6 coffee is $1.20, and many people round up to $2 because the service was worth more than the arithmetic. Tip below 15% only when the service itself was the problem, and even then it is usually better to speak to a manager than to punish the server silently: a low tip with no explanation teaches nobody anything. And remember that the range is an American convention. In some countries a service charge is already included in the bill, and in parts of East Asia tipping can be seen as insulting — check the local custom before you travel, not after you sit down.</p>
+          </article>
+
+          <article class="guide">
+            <h3>Splitting the bill fairly</h3>
+            <p>There are two ways to split a bill with a tip, and they give exactly the same answer: add the tip to the total first and then divide, or divide the bill first and tip each person's share. The maths is the same because multiplication and division commute — (bill + tip) ÷ people is the same as bill ÷ people + tip ÷ people. So use whichever order is easier in the moment, and stop arguing about it at the table.</p>
+            <div class="worked"><strong>Worked example.</strong> A $96 bill, four people, 20% tip. Tip-first: tip is $96 × 0.20 = $19.20, total $115.20, each person pays $115.20 ÷ 4 = <strong>$28.80</strong>. Split-first: each share is $96 ÷ 4 = $24.00, each tip is $24.00 × 0.20 = $4.80, each person pays $24.00 + $4.80 = <strong>$28.80</strong>. Same answer, two routes.</div>
+            <p>An equal split only works when everyone ordered roughly the same. When one person had the $80 steak and the other three had $20 salads, an equal split is not fair — it is a subsidy. The fix is to split by what each person ordered: work out each person's share of the bill, add the same tip percentage to each share, and everyone pays their own total. On a $140 bill where one person ordered $80 and the other three ordered $20 each, with a 20% tip, the big orderer pays $80 + $16 = $96 and the other three pay $20 + $4 = $24 each — and the total still comes to $168. One practical tip: settle it before the card machine arrives. Decide who pays the bill and who reimburses them, or ask the server to split the payment — most restaurants will, and it beats four people doing arithmetic over a card reader.</p>
+          </article>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="section" id="faq">
+          <h2>Frequently asked questions</h2>
+          <p class="lede">Straight answers about what these numbers mean — and what they don't.</p>
+
+          <details class="faq">
+            <summary>Is the tip calculated before or after tax?</summary>
+            <div class="a"><p>Before tax. The standard US convention is to tip a percentage of the pre-tax bill — the price of the food or service before sales tax is added. On a $48 meal with 8% tax, a 20% tip is $9.60 on the pre-tax price, not $10.37 on the $51.84 taxed total. This site's calculators always tip on the pre-tax amount, and the discount, tax and tip tool shows each line separately so you can see it.</p></div>
+          </details>
+          <details class="faq">
+            <summary>How much should I tip at a restaurant?</summary>
+            <div class="a"><p>15% to 20% of the pre-tax bill is the standard US range: 15% for adequate service, 20% for good service, and more for exceptional service. The exact amount is your call — these are common conventions, not rules — and you can change the percentages in the "How much should I tip?" calculator above.</p></div>
+          </details>
+          <details class="faq">
+            <summary>How much should I tip a delivery driver?</summary>
+            <div class="a"><p>15% to 20% of the pre-tax order total is the usual range, with a minimum of around $3 to $5 on small orders so the tip is worth the trip. Bad weather, a long distance or a heavy order are common reasons to tip towards the top of the range.</p></div>
+          </details>
+          <details class="faq">
+            <summary>How do I split a bill between people?</summary>
+            <div class="a"><p>Add the tip to the total first, then divide by the number of people — or split the bill first and tip each share; the maths gives the same answer either way. On a $96 bill with a 20% tip, the total is $115.20, so four people pay $28.80 each. If one person ordered far more than the rest, split by what each person ordered instead of equally — see the guide above.</p></div>
+          </details>
+          <details class="faq">
+            <summary>What percentage did I tip?</summary>
+            <div class="a"><p>Divide the tip you paid by the pre-tax bill and multiply by 100. A $16 tip on an $80 bill is 16 ÷ 80 × 100 = 20%. The reverse tip calculator above does this for you and tells you whether the result is below, at or above the usual 15–20% standard.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Do I have to tip for takeout?</summary>
+            <div class="a"><p>No — tipping for takeout is optional. There is no service at the table, so there is no expected percentage. Many people leave nothing, or a small amount such as 10% or a couple of dollars, especially for a large or complicated order. The choice is yours.</p></div>
+          </details>
+          <details class="faq">
+            <summary>What is the tipped minimum wage?</summary>
+            <div class="a"><p>Under federal US law, an employer must pay a tipped worker at least $2.13 per hour in cash wages, and the worker's cash wages plus tips must reach at least $7.25 per hour — if they don't, the employer must make up the difference. Many states require a higher cash wage, so check your own state's rate. The tipped worker calculator above illustrates the federal rule only; it is not legal advice.</p></div>
+          </details>
+        </section>
+
+        <!-- ============ Trust ============ -->
+        <section class="section" id="trust">
+          <h2>About this site</h2>
+          <div class="trust-grid">
+            <div class="trust" id="about">
+              <h3>About</h3>
+              <p>Tip &amp; Bill Calculators is a small, free set of browser-based tools: a tip calculator, a split the bill calculator, a how much to tip guide with the usual range for each service, a reverse tip calculator, a discount, tax and tip total, and a tipped worker pay calculator. Every result shows the formula and sources behind it, so you can verify the maths rather than take it on trust. Tips are always calculated on the pre-tax bill, tip ranges are common US conventions rather than rules, and the tipped worker tool is an illustration of the federal rule, not legal advice.</p>
+            </div>
+            <div class="trust" id="privacy">
+              <h3>Privacy</h3>
+<p><strong>Advertising:</strong> We use Google AdSense to show ads on this site. Google and its partners use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising at any time via Google Ads Settings (google.com/settings/ads).</p>
+              <p>Nothing is uploaded or stored. Every calculation runs entirely in your browser on this page — your bill amounts and results never leave your device, are never saved, and there are no accounts, cookies or tracking scripts involved.</p>
+            </div>
+            <div class="trust" id="terms">
+              <h3>Terms</h3>
+              <p>These calculators are provided free for general information. Results are simple arithmetic based on the formulas and sources shown on the page, and the tipped worker result is an illustration of the federal rule, not legal or tax advice. They are not a substitute for professional advice of any kind. Use the tools at your own discretion and confirm important decisions — especially anything about pay or the law — with a qualified professional.</p>
+            </div>
+            <div class="trust" id="disclosure">
+              <h3>Affiliate Disclosure</h3>
+              <p>This site contains no affiliate links yet and earns no money from recommendations. If that ever changes, the affected links will be clearly marked and this disclosure updated before they go live.</p>
+            </div>
+            <div class="trust" id="contact">
+              <h3>Contact</h3>
+              <p>Questions, corrections or formula suggestions are welcome at <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. If you spot a calculation you think is wrong, include the inputs you used so it can be reproduced and checked.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>Tip &amp; Bill Calculators — free, no sign-up, runs 100% in your browser.</span>
+        <span>Revenue $0.00 — traffic no data — monetization not active.</span>
+      </footer>
+    </div>
+    <script>
+      "use strict";
+      var $ = function (id) { return document.getElementById(id); };
+
+      /* ---------- money helpers ---------- */
+      function r2(n) { return Math.round(n * 100) / 100; }
+      function money(n) { return "$" + r2(n).toFixed(2); }
+      function num(v, fb) { var n = parseFloat(v); return isFinite(n) ? n : fb; }
+      function clampMin(n, min) { return n < min ? min : n; }
+      function setMsg(el, html) {
+        if (!html) { el.className = "msg"; el.innerHTML = ""; return; }
+        el.innerHTML = html; el.className = "msg show";
+      }
+      function dash(el) { el.textContent = "—"; }
+
+      /* ---------- 1. Tip Calculator ---------- */
+      function calcTip() {
+        var bill = Math.max(0, num($("tip-bill").value, 0));
+        var pct = num($("tip-pct-num").value, 0);
+        if (pct < 0) pct = 0; if (pct > 100) pct = 100;
+        var people = Math.max(1, Math.floor(num($("tip-people").value, 1)) || 1);
+        var tip = r2(bill * pct / 100);
+        var total = r2(bill + tip);
+        $("tip-amt").textContent = money(tip);
+        $("tip-total").textContent = money(total);
+        $("tip-per").textContent = money(tip / people);
+        $("tip-total-per").textContent = money(total / people);
+        var presets = document.querySelectorAll(".preset");
+        for (var i = 0; i < presets.length; i++) {
+          presets[i].setAttribute("aria-pressed", String(Number(presets[i].getAttribute("data-pct")) === pct));
+        }
+      }
+      function setTipPct(p) {
+        $("tip-pct").value = p;
+        $("tip-pct-num").value = p;
+        calcTip();
+      }
+
+      /* ---------- 2. Split the Bill ---------- */
+      function calcSplit() {
+        var total = Math.max(0, num($("split-total").value, 0));
+        var people = Math.max(1, Math.floor(num($("split-people").value, 1)) || 1);
+        var pct = num($("split-tip").value, 0);
+        if (pct < 0) pct = 0; if (pct > 100) pct = 100;
+        var tip = r2(total * pct / 100);
+        var grand = r2(total + tip);
+        $("split-tip-amt").textContent = money(tip);
+        $("split-grand").textContent = money(grand);
+        $("split-each").textContent = money(grand / people);
+      }
+
+      /* ---------- 3. How Much Should I Tip? ---------- */
+      var SERVICES = {
+        restaurant:   { kind: "pct",  lo: 15, hi: 20, note: "15–20% of the pre-tax bill is the standard US range for table service." },
+        delivery:     { kind: "pct",  lo: 15, hi: 20, note: "15–20% of the pre-tax order total, with about $3–$5 as a floor on small orders." },
+        rideshare:    { kind: "pct",  lo: 15, hi: 20, note: "Around 15% is the usual figure for a rideshare or taxi, up to 20% for good service or help with bags." },
+        hair:         { kind: "pct",  lo: 15, hi: 20, note: "15–20% of the pre-tax price is the usual range for a hairstylist or barber." },
+        nails:        { kind: "pct",  lo: 10, hi: 20, note: "10–20% of the pre-tax price is the usual range for a nail salon." },
+        bartender:    { kind: "pct",  lo: 15, hi: 20, note: "15–20% of the bar tab; the alternative convention is $1–$2 per drink." },
+        housekeeping: { kind: "flat", lo: 1,  hi: 2,  note: "$1–$2 per person per night, left daily — not a percentage of the room rate." },
+        movers:       { kind: "flat", lo: 20, hi: 50, note: "$20–$50 per worker per day, more for a difficult, long or heavy move." },
+        valet:        { kind: "flat", lo: 3,  hi: 5,  note: "$3–$5 when the car is returned." }
+      };
+      function applyService() {
+        var key = $("tip3-service").value;
+        var s = SERVICES[key] || SERVICES.restaurant;
+        $("tip3-lo").value = s.lo;
+        $("tip3-hi").value = s.hi;
+        $("tip3-lo-label").textContent = s.kind === "pct" ? "Low end (%)" : "Low end ($)";
+        $("tip3-hi-label").textContent = s.kind === "pct" ? "High end (%)" : "High end ($)";
+        $("tip3-hk-nights-field").style.display = key === "housekeeping" ? "" : "none";
+        $("tip3-hk-guests-field").style.display = key === "housekeeping" ? "" : "none";
+        $("tip3-mv-workers-field").style.display = key === "movers" ? "" : "none";
+        $("tip3-mv-days-field").style.display = key === "movers" ? "" : "none";
+        setMsg($("tip3-note"), s.note);
+        calcHowMuch();
+      }
+      function calcHowMuch() {
+        var key = $("tip3-service").value;
+        var s = SERVICES[key] || SERVICES.restaurant;
+        var bill = Math.max(0, num($("tip3-bill").value, 0));
+        var lo = Math.max(0, num($("tip3-lo").value, s.lo));
+        var hi = Math.max(0, num($("tip3-hi").value, s.hi));
+        if (hi < lo) { var t = lo; lo = hi; hi = t; }
+        var tipLo, tipHi, rangeText;
+        if (s.kind === "pct") {
+          tipLo = r2(bill * lo / 100);
+          tipHi = r2(bill * hi / 100);
+          rangeText = lo + "% – " + hi + "%";
+        } else {
+          var mult = 1;
+          if (key === "housekeeping") mult = Math.max(1, Math.floor(num($("tip3-nights").value, 1)) || 1) * Math.max(1, Math.floor(num($("tip3-guests").value, 1)) || 1);
+          if (key === "movers") mult = Math.max(1, Math.floor(num($("tip3-workers").value, 1)) || 1) * Math.max(1, Math.floor(num($("tip3-days").value, 1)) || 1);
+          tipLo = r2(lo * mult);
+          tipHi = r2(hi * mult);
+          rangeText = money(lo) + " – " + money(hi) + (key === "housekeeping" ? " per person, per night" : key === "movers" ? " per worker, per day" : " flat");
+        }
+        $("tip3-tip").textContent = money(tipLo) + " – " + money(tipHi);
+        $("tip3-total").textContent = money(bill + tipLo) + " – " + money(bill + tipHi);
+        $("tip3-range").textContent = rangeText;
+      }
+
+      /* ---------- 4. Reverse Tip Calculator ---------- */
+      function calcReverse() {
+        var bill = Math.max(0, num($("rev-bill").value, 0));
+        var mode = $("rev-mode").value;
+        $("rev-tip-field").style.display = mode === "tip" ? "" : "none";
+        $("rev-total-field").style.display = mode === "total" ? "" : "none";
+        var tip, total;
+        if (mode === "total") {
+          total = Math.max(0, num($("rev-total").value, 0));
+          tip = r2(total - bill);
+        } else {
+          tip = Math.max(0, num($("rev-tip").value, 0));
+          total = r2(bill + tip);
+        }
+        if (bill <= 0) {
+          dash($("rev-pct")); dash($("rev-tip-amt")); dash($("rev-total-amt"));
+          setMsg($("rev-verdict"), "<strong>Enter a bill amount above $0.</strong> A tip percentage needs a bill to divide by.");
+          return;
+        }
+        var pct = r2(tip / bill * 100);
+        $("rev-pct").textContent = pct.toFixed(2) + "%";
+        $("rev-tip-amt").textContent = money(tip);
+        $("rev-total-amt").textContent = money(total);
+        var verdict;
+        if (pct < 10) verdict = "<strong>That's a " + pct.toFixed(0) + "% tip — below the usual standard.</strong> The usual US range for table service is 15–20% of the pre-tax bill.";
+        else if (pct < 15) verdict = "<strong>That's a " + pct.toFixed(0) + "% tip — a little below the usual 15–20% standard.</strong>";
+        else if (pct <= 20) verdict = "<strong>That's a " + pct.toFixed(0) + "% tip — standard.</strong> The usual US range for table service is 15–20% of the pre-tax bill.";
+        else if (pct <= 25) verdict = "<strong>That's a " + pct.toFixed(0) + "% tip — generous.</strong> Above the usual 15–20% standard.";
+        else verdict = "<strong>That's a " + pct.toFixed(0) + "% tip — very generous.</strong> Well above the usual 15–20% standard.";
+        setMsg($("rev-verdict"), verdict);
+      }
+
+      /* ---------- 5. Discount, Tax & Tip Total ---------- */
+      function calcDTT() {
+        var bill = Math.max(0, num($("dtt-bill").value, 0));
+        var disc = num($("dtt-disc").value, 0); if (disc < 0) disc = 0; if (disc > 100) disc = 100;
+        var tax = Math.max(0, num($("dtt-tax").value, 0));
+        var tipP = num($("dtt-tip").value, 0); if (tipP < 0) tipP = 0; if (tipP > 100) tipP = 100;
+        var sub = r2(bill * (1 - disc / 100));
+        var taxAmt = r2(sub * tax / 100);
+        var tipAmt = r2(sub * tipP / 100);
+        $("dtt-disc-amt").textContent = money(sub);
+        $("dtt-tax-amt").textContent = money(taxAmt);
+        $("dtt-tip-amt").textContent = money(tipAmt);
+        $("dtt-total").textContent = money(r2(sub + taxAmt + tipAmt));
+      }
+
+      /* ---------- 6. Tipped Worker Pay Calculator ---------- */
+      function calcTipped() {
+        var wage = Math.max(0, num($("tw-wage").value, 0));
+        var hours = Math.max(0, num($("tw-hours").value, 0));
+        var tips = Math.max(0, num($("tw-tips").value, 0));
+        var cash = r2(wage * hours);
+        var total = r2(cash + tips);
+        var floor = r2(7.25 * hours);
+        $("tw-cash").textContent = money(cash);
+        $("tw-total").textContent = money(total);
+        $("tw-floor").textContent = money(floor);
+        if (hours > 0) $("tw-eff").textContent = money(total / hours) + " / hr";
+        else dash($("tw-eff"));
+        var diff = r2(total - floor);
+        if (diff > 0) setMsg($("tw-verdict"), "<strong>Above the federal floor by " + money(diff) + " — no top-up needed.</strong>");
+        else if (diff < 0) setMsg($("tw-verdict"), "<strong>Below the federal floor by " + money(-diff) + " — the employer must top up " + money(-diff) + ".</strong>");
+        else setMsg($("tw-verdict"), "<strong>Exactly at the federal floor — no top-up needed.</strong>");
+      }
+
+      function recalcAll() { calcTip(); calcSplit(); calcHowMuch(); calcReverse(); calcDTT(); calcTipped(); }
+
+      document.addEventListener("input", function (e) {
+        var t = e.target;
+        if (!t) return;
+        if (t.id === "tip-pct") { $("tip-pct-num").value = t.value; }
+        else if (t.id === "tip-pct-num") { $("tip-pct").value = t.value; }
+        recalcAll();
+      });
+      document.addEventListener("change", function (e) {
+        var t = e.target;
+        if (!t) return;
+        if (t.id === "tip3-service") applyService();
+        else if (t.id === "rev-mode") calcReverse();
+        else recalcAll();
+      });
+      document.addEventListener("click", function (e) {
+        var t = e.target;
+        if (!t) return;
+        if (t.classList && t.classList.contains("preset")) setTipPct(Number(t.getAttribute("data-pct")));
+      });
+
+      applyService();
+      recalcAll();
+    </script>
+
+<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a></p></section>
+</body>
+</html>
