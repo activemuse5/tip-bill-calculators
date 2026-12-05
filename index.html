@@ -61,6 +61,11 @@
         },
         {
           "@type": "Question",
+          "name": "I only know the total I paid — how do I work out the tip percentage?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Subtract the pre-tax bill from the total you paid — that is the tip. Then divide the tip by the pre-tax bill and multiply by 100. On an $80 bill with a $96 total, the tip is $96 − $80 = $16, and $16 ÷ $80 × 100 = 20%. The reverse tip calculator above does this for you: choose \"The total I paid\" and enter the two amounts. The reverse tip guide has more worked examples." }
+        },
+        {
+          "@type": "Question",
           "name": "Do I have to tip for takeout?",
           "acceptedAnswer": { "@type": "Answer", "text": "No — tipping for takeout is optional. There is no service at the table, so there is no expected percentage. Many people leave nothing, or a small amount such as 10% or a couple of dollars, especially for a large or complicated order. The choice is yours." }
         },
@@ -480,7 +485,7 @@
             </div>
           </div>
 
-          <p class="formula"><strong>Formula:</strong> tip% = (tip paid ÷ bill) × 100; if you enter the total instead, tip paid = total paid − bill. <strong>Sources:</strong> calculator.net tip calculator definition (tip = bill × percentage, inverted); Consumer Reports tipping guide (multiply the pre-tax total by 0.15 or 0.2).</p>
+          <p class="formula"><strong>Formula:</strong> tip% = (tip paid ÷ bill) × 100; if you enter the total instead, tip paid = total paid − bill. <strong>Sources:</strong> calculator.net tip calculator definition (tip = bill × percentage, inverted); Consumer Reports tipping guide (multiply the pre-tax total by 0.15 or 0.2). See the <a href="#guide-reversetip">reverse tip guide</a> for worked examples.</p>
           <p class="notice">The verdict compares your tip with the usual 15–20% US standard for table service. Below 10% is below standard, 15–20% is standard, and above 25% is very generous — but the right amount is always your call.</p>
         </article>
 
@@ -605,6 +610,15 @@
             <p>Two things to get right. First, the per-day part matters: a two-day move is two days of tipping, not one. Second, the amount is your call — the range is a common convention, not a rule — so judge the crew you actually had: a careful, fast crew that protected your floors earns the top of the range, and a crew that damaged things earns a conversation with the company, not a silent low tip. The calculator above works it out for any number of movers and days.</p>
             <p>Try your own numbers in the <a href="#howmuch">how much should I tip calculator</a> — pick "Movers", enter the workers and days, and it shows the range.</p>
           </article>
+
+          <article class="guide" id="guide-reversetip">
+            <h3>Reverse tip: work out the bill before the tip</h3>
+            <p>Most tip calculators work forwards: you know the bill and the percentage, and they tell you the tip. The reverse tip calculator works backwards: you know the bill and what you actually paid, and it tells you the percentage. It answers the question you ask yourself on the way home — "did I tip 15% or 20%?" — and it is also the way to check a tip that was added for you, for example a service charge on a large party, or a tip you left in a hurry and want to double-check.</p>
+            <div class="worked"><strong>Worked example.</strong> A $80 bill and a $16 tip: 16 ÷ 80 × 100 = <strong>20.00%</strong> — standard. A $50 bill and a $7.50 tip: 7.50 ÷ 50 × 100 = <strong>15.00%</strong> — standard, at the bottom of the usual range. A $120 bill and a $30 tip: 30 ÷ 120 × 100 = <strong>25.00%</strong> — generous. A $64 bill and an $8 tip: 8 ÷ 64 × 100 = <strong>12.50%</strong> — a little below the usual 15–20% standard.</div>
+            <p>If you only know the total you paid, not the tip itself, subtract the bill from the total first — the difference is the tip — and then run the same calculation. On an $80 bill with a $96 total, the tip is $96 − $80 = $16, and 16 ÷ 80 × 100 = <strong>20.00%</strong>. The calculator above has a "The total I paid" mode that does exactly this, and it also shows the tip and the total alongside the percentage so you can see all three numbers at once.</p>
+            <p>One thing to get right: always divide by the pre-tax bill. If you divide by the taxed total instead, you understate the percentage you actually tipped. On a $48 meal with 8% sales tax, the taxed total is $51.84 and a $9.60 tip is genuinely 20% of the pre-tax bill — but 9.60 ÷ 51.84 × 100 = 18.52%, which would wrongly make a standard tip look below standard. And remember what the verdict means: the calculator calls below 10% below standard, 10–15% a little below, 15–20% standard, 20–25% generous and above 25% very generous — against the usual 15–20% US range for table service. That range is a common convention (evidence grade B — Consumer Reports tipping guide and the calculator.net tip calculator, both cited above), not a rule, so the verdict is a guide to what you did, not a judgement of what you should have done.</p>
+            <p>Try your own numbers in the <a href="#reversetip">reverse tip calculator</a> — enter the bill and the tip you paid, or the total you paid, and it shows the percentage with a verdict.</p>
+          </article>
         </section>
 
         <!-- ============ FAQ ============ -->
@@ -631,6 +645,10 @@
           <details class="faq">
             <summary>What percentage did I tip?</summary>
             <div class="a"><p>Divide the tip you paid by the pre-tax bill and multiply by 100. A $16 tip on an $80 bill is 16 ÷ 80 × 100 = 20%. The reverse tip calculator above does this for you and tells you whether the result is below, at or above the usual 15–20% standard.</p></div>
+          </details>
+          <details class="faq">
+            <summary>I only know the total I paid — how do I work out the tip percentage?</summary>
+            <div class="a"><p>Subtract the pre-tax bill from the total you paid — that is the tip. Then divide the tip by the pre-tax bill and multiply by 100. On an $80 bill with a $96 total, the tip is $96 − $80 = $16, and $16 ÷ $80 × 100 = 20%. The reverse tip calculator above does this for you: choose "The total I paid" and enter the two amounts. The reverse tip guide has more worked examples.</p></div>
           </details>
           <details class="faq">
             <summary>Do I have to tip for takeout?</summary>
@@ -874,6 +892,6 @@
       recalcAll();
     </script>
 
-<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a></p></section>
+<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a></p></section>
 </body>
 </html>
