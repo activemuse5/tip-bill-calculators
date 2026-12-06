@@ -87,6 +87,11 @@
           "@type": "Question",
           "name": "How much should I tip movers?",
           "acceptedAnswer": { "@type": "Answer", "text": "The usual US range is $20–$50 per mover per day, in cash, at the end of the job. Two movers for one day is $40–$100; three movers for one day is $60–$150; two movers for two days is $80–$200. Tip more for stairs, heavy items or a long day. The movers guide has the full worked examples." }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the bill doesn't divide evenly?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Round each share to the nearest cent and let one person cover the leftover cent or two. On a $100 bill with an 18% tip the total is $118.00, so three people pay $39.33 each — $117.99 between them — and one of them pays $39.34 to make $118.00. On an $85 bill with a 15% tip the total is $97.75, so two people pay $48.88 each — $97.76 between them, one cent over. The split-bill calculator above rounds each share the same way, and Guide 6 works through both cases." }
         }
       ]
     }
@@ -376,7 +381,7 @@
           </div>
 
           <p class="formula"><strong>Formula:</strong> tip = total × tip%; grand total = total + tip; each person pays = grand total ÷ people. <strong>Sources:</strong> calculator.net shared bill tip calculator (price + tip % + number of people → tip and total per person); Consumer Reports tipping guide (multiply the pre-tax total by the percentage).</p>
-          <p class="notice">An equal split assumes everyone ordered roughly the same. If one person ordered far more, split by what each person ordered instead — see the guide below.</p>
+          <p class="notice">An equal split assumes everyone ordered roughly the same. If one person ordered far more, split by what each person ordered instead — see the guide below. For the equal-split maths — including what happens when the bill will not divide evenly — see <a href="#guide-split-evenly">Guide 6: how to split the bill evenly</a>.</p>
         </article>
 
         <!-- ============ 3. How Much Should I Tip? ============ -->
@@ -628,6 +633,15 @@
             <p>One thing to get right: always divide by the pre-tax bill. If you divide by the taxed total instead, you understate the percentage you actually tipped. On a $48 meal with 8% sales tax, the taxed total is $51.84 and a $9.60 tip is genuinely 20% of the pre-tax bill — but 9.60 ÷ 51.84 × 100 = 18.52%, which would wrongly make a standard tip look below standard. And remember what the verdict means: the calculator calls below 10% below standard, 10–15% a little below, 15–20% standard, 20–25% generous and above 25% very generous — against the usual 15–20% US range for table service. That range is a common convention (evidence grade B — Consumer Reports tipping guide and the calculator.net tip calculator, both cited above), not a rule, so the verdict is a guide to what you did, not a judgement of what you should have done.</p>
             <p>Try your own numbers in the <a href="#reversetip">reverse tip calculator</a> — enter the bill and the tip you paid, or the total you paid, and it shows the percentage with a verdict.</p>
           </article>
+
+          <article class="guide" id="guide-split-evenly">
+            <h3>How to split the bill evenly</h3>
+            <p>An even split is three steps: work out the tip, add it to the bill, then divide the grand total by the number of people. The tip is always worked out on the pre-tax bill — the same convention every calculator on this page uses — so enter the pre-tax total from the receipt, not the total after sales tax. If your receipt only shows the after-tax total, use that figure instead and the same maths applies, but the tip percentage then applies to the taxed figure, so the tip comes out slightly higher.</p>
+            <div class="worked"><strong>Worked example — the calculator's defaults.</strong> A $120 bill, four people, 20% tip. Tip: $120 × 0.20 = <strong>$24.00</strong>. Grand total: $120 + $24.00 = <strong>$144.00</strong>. Each person pays $144.00 ÷ 4 = <strong>$36.00</strong>. Five people on a $200 bill at 20% works out just as cleanly: $40.00 tip, $240.00 total, <strong>$48.00</strong> each.</div>
+            <p>The awkward case is a total that will not divide evenly. A $100 bill with an 18% tip is $118.00 in total, and $118.00 ÷ 3 = $39.33 to the cent — but three shares of $39.33 add up to $117.99, one cent short of the bill. The fix is simple: one person pays $39.34 and the other two pay $39.33. The same thing happens in the other direction: an $85 bill with a 15% tip is $97.75, and $97.75 ÷ 2 = $48.875, which rounds to $48.88 each — $97.76 between them, one cent over the bill, which is one cent extra on the tip. Either way the gap is a single cent, and the person who covers it is paying a cent more or less than an exact share — not worth a second round of arithmetic at the table.</p>
+            <p>Two habits make the split painless. First, agree the tip percentage before anyone does the division — the argument is never about the division, it is about whether 18% or 20% is right. Second, settle it before the card machine arrives: decide who puts the whole bill on their card and who reimburses them, or ask the server to split the payment — most restaurants will, and it beats four people doing arithmetic over a card reader.</p>
+            <p>Try your own numbers in the <a href="#splitbill">split the bill calculator</a> — enter the total, the people and the tip percentage, and it shows each person's share with the tip and grand total alongside.</p>
+          </article>
         </section>
 
         <!-- ============ FAQ ============ -->
@@ -670,6 +684,10 @@
           <details class="faq">
             <summary>How much should I tip movers?</summary>
             <div class="a"><p>The usual US range is $20–$50 per mover per day, in cash, at the end of the job. Two movers for one day is $40–$100; three movers for one day is $60–$150; two movers for two days is $80–$200. Tip more for stairs, heavy items or a long day. The movers guide has the full worked examples.</p></div>
+          </details>
+          <details class="faq">
+            <summary>What if the bill doesn't divide evenly?</summary>
+            <div class="a"><p>Round each share to the nearest cent and let one person cover the leftover cent or two. On a $100 bill with an 18% tip the total is $118.00, so three people pay $39.33 each — $117.99 between them — and one of them pays $39.34 to make $118.00. On an $85 bill with a 15% tip the total is $97.75, so two people pay $48.88 each — $97.76 between them, one cent over. The split-bill calculator above rounds each share the same way, and Guide 6 works through both cases.</p></div>
           </details>
         </section>
 
@@ -901,6 +919,6 @@
       recalcAll();
     </script>
 
-<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a></p></section>
+<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a> · <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a></p></section>
 </body>
 </html>
